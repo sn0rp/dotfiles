@@ -7,6 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "outline_panel": {
+    "button": false
+  },
   "project_panel": {
     "dock": "left"
   },
@@ -29,4 +32,23 @@
     "light": "One Light",
     "dark": "One Dark",
   },
+  "lsp": {
+    "texlab": {
+      "settings": {
+        "texlab": {
+          "build": {
+            "onSave": true,
+            "forwardSearchAfter": false,
+            "executable": "latexmk",
+            "args": [
+              "-pdf",
+              "-interaction=nonstopmode",
+              "-synctex=1",
+              "%f"
+            ]
+          }
+        }
+      }
+    }
+  }
 }
